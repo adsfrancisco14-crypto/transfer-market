@@ -1,5 +1,54 @@
 [
   {
+    "id": "850e2a1ef959b25b5ea0",
+    "title": "Crystal Palace need to strengthen in January - Frank",
+    "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
+    "originalTitle": "Crystal Palace need to strengthen in January - Frank",
+    "originalSummary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
+    "translatedTitle": "Crystal Palace need to strengthen in January - Frank",
+    "translatedSummary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-29T17:06:28+00:00",
+    "firstSeen": "2026-11-29T17:35:43.213580+00:00",
+    "lastSeen": "2026-11-29T17:35:43.213584+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Crystal Palace"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "800125dea2a6e646bc36",
     "title": "Man Utd trigger Fernandes' one-year contract extension",
     "summary": "Manchester United activate an option on captain Bruno Fernandes' contract, extending it until 2028.",
@@ -1255,7 +1304,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-11-29T16:57:04.317721+00:00",
+    "lastSeen": "2026-11-29T17:35:45.286876+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
