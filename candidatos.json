@@ -12,7 +12,7 @@
     "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
     "date": "2026-11-30T12:24:00+00:00",
     "firstSeen": "2026-11-30T14:00:27.735111+00:00",
-    "lastSeen": "2026-11-30T18:22:10.002853+00:00",
+    "lastSeen": "2026-11-30T19:33:45.346908+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -49,6 +49,55 @@
     "engineVersion": "7.3"
   },
   {
+    "id": "5fc4cea053c00cb10852",
+    "title": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
+    "summary": "",
+    "originalTitle": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
+    "originalSummary": "",
+    "translatedTitle": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
+    "translatedSummary": "",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+    "date": "2026-11-29T20:00:00+00:00",
+    "firstSeen": "2026-11-24T10:18:36.385504+00:00",
+    "lastSeen": "2026-11-30T19:33:45.346881+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "850e2a1ef959b25b5ea0",
     "title": "Crystal Palace need to strengthen in January - Frank",
     "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-29T17:06:28+00:00",
     "firstSeen": "2026-11-29T17:35:43.213580+00:00",
-    "lastSeen": "2026-11-30T18:22:10.001865+00:00",
+    "lastSeen": "2026-11-30T19:33:45.346224+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -571,55 +620,6 @@
       {
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn31z553go?at_medium=RSS&at_campaign=rss"
-      }
-    ],
-    "sourceCount": 1,
-    "translationStatus": "failed",
-    "translationVersion": "",
-    "displayLanguage": "original",
-    "engineVersion": "7.3"
-  },
-  {
-    "id": "5fc4cea053c00cb10852",
-    "title": "Transfer Centre LIVE! 'Real Madrid close to agreeing new contract with Bellingham'",
-    "summary": "",
-    "originalTitle": "Transfer Centre LIVE! 'Real Madrid close to agreeing new contract with Bellingham'",
-    "originalSummary": "",
-    "translatedTitle": "Transfer Centre LIVE! 'Real Madrid close to agreeing new contract with Bellingham'",
-    "translatedSummary": "",
-    "source": "Sky Sports",
-    "domain": "www.skysports.com",
-    "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-    "date": "2026-11-24T09:20:00+00:00",
-    "firstSeen": "2026-11-24T10:18:36.385504+00:00",
-    "lastSeen": "2026-11-24T11:17:55.704155+00:00",
-    "status": "Rumor",
-    "suggestedStatus": "Rumor",
-    "phase": "Rumor",
-    "editorStatus": "Por verificar",
-    "verification": "Por verificar",
-    "verificationStatus": "Por verificar",
-    "transferRelevance": 40,
-    "relevance": 40,
-    "classificationReasons": [
-      "Sinal de transferência no título",
-      "Clube identificado"
-    ],
-    "player": "",
-    "detectedPlayers": [],
-    "currentClub": "",
-    "destination": "",
-    "detectedClubs": [
-      "Real Madrid"
-    ],
-    "regions": [
-      "Espanha"
-    ],
-    "league": "Espanha",
-    "sourceLinks": [
-      {
-        "source": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
       }
     ],
     "sourceCount": 1,
@@ -1353,7 +1353,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-11-30T18:22:10.002795+00:00",
+    "lastSeen": "2026-11-30T19:33:45.346842+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
