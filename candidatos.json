@@ -1,5 +1,57 @@
 [
   {
+    "id": "d15013bf48a66301196a",
+    "title": "Freedman in talks over Forest sporting director job",
+    "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+    "originalTitle": "Freedman in talks over Forest sporting director job",
+    "originalSummary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+    "translatedTitle": "Freedman in talks over Forest sporting director job",
+    "translatedSummary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-01T20:55:47+00:00",
+    "firstSeen": "2026-12-01T21:27:09.608852+00:00",
+    "lastSeen": "2026-12-01T21:27:09.608855+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 70,
+    "relevance": 70,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Referência a negociações",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Nottingham Forest",
+      "Sporting"
+    ],
+    "regions": [
+      "Inglaterra",
+      "Portugal"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "167c53fdd325758d9c6a",
     "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
     "summary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
@@ -12,7 +64,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-01T17:12:13+00:00",
     "firstSeen": "2026-12-01T17:39:47.508595+00:00",
-    "lastSeen": "2026-12-01T19:29:39.938063+00:00",
+    "lastSeen": "2026-12-01T21:27:13.497953+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -254,7 +306,7 @@
     "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-29T17:06:28+00:00",
     "firstSeen": "2026-11-29T17:35:43.213580+00:00",
-    "lastSeen": "2026-12-01T19:29:39.937378+00:00",
+    "lastSeen": "2026-12-01T21:27:13.497521+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1497,7 +1549,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-01T19:29:39.938022+00:00",
+    "lastSeen": "2026-12-01T21:27:13.497918+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
