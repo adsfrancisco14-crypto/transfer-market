@@ -1,5 +1,55 @@
 [
   {
+    "id": "c2352c6233cbfcd973a5",
+    "title": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
+    "summary": "On loan at Crystal Palace, Axel Disasi cannot play against parent club Chelsea on Wednesday night. But the French defender has faced worse.",
+    "originalTitle": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
+    "originalSummary": "On loan at Crystal Palace, Axel Disasi cannot play against parent club Chelsea on Wednesday night. But the French defender has faced worse.",
+    "translatedTitle": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
+    "translatedSummary": "On loan at Crystal Palace, Axel Disasi cannot play against parent club Chelsea on Wednesday night. But the French defender has faced worse.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13618626/axel-disasi-interview-crystal-palace-defender-discusses-being-part-of-chelsea-bomb-squad-and-how-eagles-are-trying-to-ease-relegation-fears",
+    "date": "2026-12-01T07:47:00+00:00",
+    "firstSeen": "2026-12-01T11:39:18.089054+00:00",
+    "lastSeen": "2026-12-01T11:39:18.089057+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Chelsea",
+      "Crystal Palace"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13618626/axel-disasi-interview-crystal-palace-defender-discusses-being-part-of-chelsea-bomb-squad-and-how-eagles-are-trying-to-ease-relegation-fears"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "7187406184af4b279346",
     "title": "Papers: Palace and Sunderland eye Spurs' Richarlison",
     "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
@@ -159,7 +209,7 @@
     "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-29T17:06:28+00:00",
     "firstSeen": "2026-11-29T17:35:43.213580+00:00",
-    "lastSeen": "2026-12-01T09:21:57.911359+00:00",
+    "lastSeen": "2026-12-01T11:39:18.752900+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1402,7 +1452,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-01T09:21:57.912862+00:00",
+    "lastSeen": "2026-12-01T11:39:18.753503+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
