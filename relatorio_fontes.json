@@ -1,6 +1,6 @@
 {
   "engineVersion": "7.3",
-  "updatedAt": "2026-12-01T06:53:30.071376+00:00",
+  "updatedAt": "2026-12-01T09:22:51.732876+00:00",
   "sources": [
     {
       "source": "BBC Sport",
@@ -15,10 +15,10 @@
       "url": "https://www.skysports.com/rss/12040",
       "success": true,
       "itemsFound": 20,
-      "itemsAccepted": 3,
+      "itemsAccepted": 0,
       "error": ""
     }
   ],
-  "acceptedTotal": 5,
+  "acceptedTotal": 2,
   "savedTotal": 57
 }
