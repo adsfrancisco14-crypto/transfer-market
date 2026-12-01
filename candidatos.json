@@ -1,5 +1,50 @@
 [
   {
+    "id": "167c53fdd325758d9c6a",
+    "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+    "summary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
+    "originalTitle": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+    "originalSummary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
+    "translatedTitle": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+    "translatedSummary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-01T17:12:13+00:00",
+    "firstSeen": "2026-12-01T17:39:47.508595+00:00",
+    "lastSeen": "2026-12-01T17:39:47.508601+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 45,
+    "relevance": 45,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Referência a negociações"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "c2352c6233cbfcd973a5",
     "title": "Disasi: I was genuinely hurt by Chelsea - but I'm stronger for it",
     "summary": "On loan at Crystal Palace, Axel Disasi cannot play against parent club Chelsea on Wednesday night. But the French defender has faced worse.",
@@ -209,7 +254,7 @@
     "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-29T17:06:28+00:00",
     "firstSeen": "2026-11-29T17:35:43.213580+00:00",
-    "lastSeen": "2026-12-01T15:49:56.868269+00:00",
+    "lastSeen": "2026-12-01T17:39:48.472337+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1452,7 +1497,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-01T15:49:56.868862+00:00",
+    "lastSeen": "2026-12-01T17:39:48.473217+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
