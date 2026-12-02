@@ -1,5 +1,54 @@
 [
   {
+    "id": "def62ca20192bc4a171b",
+    "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "originalTitle": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+    "originalSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "translatedTitle": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+    "translatedSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+    "date": "2026-12-01T23:00:00+00:00",
+    "firstSeen": "2026-12-02T00:46:56.547362+00:00",
+    "lastSeen": "2026-12-02T00:46:56.547364+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Aston Villa"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "d15013bf48a66301196a",
     "title": "Freedman in talks over Forest sporting director job",
     "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-01T20:55:47+00:00",
     "firstSeen": "2026-12-01T21:27:09.608852+00:00",
-    "lastSeen": "2026-12-01T23:07:34.762277+00:00",
+    "lastSeen": "2026-12-02T00:46:57.528198+00:00",
     "status": "Negociações",
     "suggestedStatus": "Negociações",
     "phase": "Negociações",
@@ -64,7 +113,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-01T17:12:13+00:00",
     "firstSeen": "2026-12-01T17:39:47.508595+00:00",
-    "lastSeen": "2026-12-01T23:07:34.762858+00:00",
+    "lastSeen": "2026-12-02T00:46:57.528892+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -306,7 +355,7 @@
     "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-29T17:06:28+00:00",
     "firstSeen": "2026-11-29T17:35:43.213580+00:00",
-    "lastSeen": "2026-12-01T23:07:34.762366+00:00",
+    "lastSeen": "2026-12-02T00:46:57.528272+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1549,7 +1598,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-01T23:07:34.762829+00:00",
+    "lastSeen": "2026-12-02T00:46:57.528848+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
