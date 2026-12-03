@@ -1,5 +1,54 @@
 [
   {
+    "id": "c734535d470d3a852b67",
+    "title": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
+    "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "originalTitle": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
+    "originalSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "translatedTitle": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
+    "translatedSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13619466/manchester-united-transfer-news-arsenal-ready-to-rival-man-utd-for-como-star-nico-paz-with-united-also-keen-on-teenager-louis-page-paper-talk",
+    "date": "2026-12-03T09:15:00+00:00",
+    "firstSeen": "2026-12-03T10:21:28.095418+00:00",
+    "lastSeen": "2026-12-03T10:21:28.095421+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13619466/manchester-united-transfer-news-arsenal-ready-to-rival-man-utd-for-como-star-nico-paz-with-united-also-keen-on-teenager-louis-page-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "390dcd59487af21dee3b",
     "title": "American dream: The growing MLS influence in the Championship",
     "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02T12:03:09+00:00",
     "firstSeen": "2026-12-02T14:16:34.271444+00:00",
-    "lastSeen": "2026-12-03T07:31:14.111954+00:00",
+    "lastSeen": "2026-12-03T10:21:29.062613+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1642,7 +1691,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-03T07:31:14.113042+00:00",
+    "lastSeen": "2026-12-03T10:21:29.063648+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
