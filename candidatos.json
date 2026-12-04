@@ -1,5 +1,54 @@
 [
   {
+    "id": "465f041a81bcd0677511",
+    "title": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
+    "summary": "Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.",
+    "originalTitle": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
+    "originalSummary": "Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.",
+    "translatedTitle": "The big transfer dilemmas facing 'desperate' Man Utd in January window",
+    "translatedSummary": "Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
+    "date": "2026-12-04T08:00:00+00:00",
+    "firstSeen": "2026-12-04T08:55:59.629550+00:00",
+    "lastSeen": "2026-12-04T08:55:59.629552+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "c734535d470d3a852b67",
     "title": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
     "summary": "The top stories and transfer rumours from Thursday's newspapers...",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02T12:03:09+00:00",
     "firstSeen": "2026-12-02T14:16:34.271444+00:00",
-    "lastSeen": "2026-12-04T07:55:11.251970+00:00",
+    "lastSeen": "2026-12-04T08:56:00.503906+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1691,7 +1740,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-04T07:55:11.253006+00:00",
+    "lastSeen": "2026-12-04T08:56:00.504440+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
