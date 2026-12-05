@@ -1,13 +1,13 @@
 {
   "engineVersion": "7.3",
-  "updatedAt": "2026-12-05T11:37:49.936912+00:00",
+  "updatedAt": "2026-12-05T12:36:18.729832+00:00",
   "sources": [
     {
       "source": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "success": true,
-      "itemsFound": 76,
-      "itemsAccepted": 5,
+      "itemsFound": 74,
+      "itemsAccepted": 6,
       "error": ""
     },
     {
@@ -15,10 +15,10 @@
       "url": "https://www.skysports.com/rss/12040",
       "success": true,
       "itemsFound": 20,
-      "itemsAccepted": 1,
+      "itemsAccepted": 0,
       "error": ""
     }
   ],
   "acceptedTotal": 6,
-  "savedTotal": 67
+  "savedTotal": 68
 }

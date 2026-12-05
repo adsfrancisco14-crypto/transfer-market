@@ -1,5 +1,54 @@
 [
   {
+    "id": "37b88e673b51456c5823",
+    "title": "Burn extends Newcastle deal until summer of 2028",
+    "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+    "originalTitle": "Burn extends Newcastle deal until summer of 2028",
+    "originalSummary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+    "translatedTitle": "Burn extends Newcastle deal until summer of 2028",
+    "translatedSummary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05T11:41:23+00:00",
+    "firstSeen": "2026-12-05T12:35:13.227505+00:00",
+    "lastSeen": "2026-12-05T12:35:13.227508+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Newcastle United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "92b4abea6ef8fc132458",
     "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
     "summary": "The top stories and transfer rumours from Saturday's newspapers...",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T16:00:12+00:00",
     "firstSeen": "2026-12-04T16:28:06.727081+00:00",
-    "lastSeen": "2026-12-05T11:36:59.446518+00:00",
+    "lastSeen": "2026-12-05T12:35:18.439254+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -110,7 +159,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T15:37:59+00:00",
     "firstSeen": "2026-12-04T16:28:07.740918+00:00",
-    "lastSeen": "2026-12-05T11:36:59.447846+00:00",
+    "lastSeen": "2026-12-05T12:35:18.439842+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -252,7 +301,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02T12:03:09+00:00",
     "firstSeen": "2026-12-02T14:16:34.271444+00:00",
-    "lastSeen": "2026-12-05T11:36:59.446724+00:00",
+    "lastSeen": "2026-12-05T12:35:18.439351+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1882,7 +1931,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-05T11:36:59.447782+00:00",
+    "lastSeen": "2026-12-05T12:35:18.439811+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
