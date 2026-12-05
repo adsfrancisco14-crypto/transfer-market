@@ -1,5 +1,54 @@
 [
   {
+    "id": "92b4abea6ef8fc132458",
+    "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+    "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "originalTitle": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+    "originalSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "translatedTitle": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+    "translatedSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+    "date": "2026-12-04T23:00:00+00:00",
+    "firstSeen": "2026-12-05T00:19:50.508616+00:00",
+    "lastSeen": "2026-12-05T00:19:50.508618+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Real Madrid"
+    ],
+    "regions": [
+      "Espanha"
+    ],
+    "league": "Espanha",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "06b92bdca819b0ee308b",
     "title": "'No plans' to loan out teenager Dowman - Arteta",
     "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T16:00:12+00:00",
     "firstSeen": "2026-12-04T16:28:06.727081+00:00",
-    "lastSeen": "2026-12-04T23:20:36.010334+00:00",
+    "lastSeen": "2026-12-05T00:19:51.574445+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T15:37:59+00:00",
     "firstSeen": "2026-12-04T16:28:07.740918+00:00",
-    "lastSeen": "2026-12-04T23:20:36.011288+00:00",
+    "lastSeen": "2026-12-05T00:19:51.575173+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -203,7 +252,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02T12:03:09+00:00",
     "firstSeen": "2026-12-02T14:16:34.271444+00:00",
-    "lastSeen": "2026-12-04T23:20:36.010489+00:00",
+    "lastSeen": "2026-12-05T00:19:51.574590+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1833,7 +1882,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-04T23:20:36.011250+00:00",
+    "lastSeen": "2026-12-05T00:19:51.575145+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
