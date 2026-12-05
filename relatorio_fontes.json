@@ -1,12 +1,12 @@
 {
   "engineVersion": "7.3",
-  "updatedAt": "2026-12-05T16:12:54.856743+00:00",
+  "updatedAt": "2026-12-05T16:58:38.618600+00:00",
   "sources": [
     {
       "source": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "success": true,
-      "itemsFound": 62,
+      "itemsFound": 59,
       "itemsAccepted": 3,
       "error": ""
     },
