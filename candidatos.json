@@ -1,5 +1,59 @@
 [
   {
+    "id": "a04ed316c874fe553acf",
+    "title": "All done deals from September-December 2026",
+    "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "originalTitle": "All done deals from September-December 2026",
+    "originalSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "originalLanguage": "en",
+    "displayLanguage": "original",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05T13:44:24+00:00",
+    "collectedAt": "2026-11-06T21:35:13+00:00",
+    "player": "",
+    "currentClub": "",
+    "destination": "",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "detectedPlayers": [],
+    "editorApproved": false,
+    "editorStatus": "Por verificar",
+    "editorNotes": "",
+    "independentSources": [
+      "BBC Sport"
+    ],
+    "engineVersion": "7.3",
+    "sourceCount": 1,
+    "firstSeen": "2026-11-07T09:35:40+00:00",
+    "lastSeen": "2026-12-05T13:48:36.245419+00:00",
+    "verification": "Aguarda verificação editorial.",
+    "classification": "Notícia de transferências",
+    "transferRelevance": 20,
+    "detectedClubs": [],
+    "translatedTitle": "All done deals from September-December 2026",
+    "translatedSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "phase": "Rumor",
+    "verificationStatus": "Por verificar",
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "translationStatus": "failed",
+    "translationVersion": ""
+  },
+  {
     "id": "37b88e673b51456c5823",
     "title": "Burn extends Newcastle deal until summer of 2028",
     "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
@@ -12,7 +66,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-05T11:41:23+00:00",
     "firstSeen": "2026-12-05T12:35:13.227505+00:00",
-    "lastSeen": "2026-12-05T12:35:13.227508+00:00",
+    "lastSeen": "2026-12-05T13:48:36.244071+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -110,7 +164,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T16:00:12+00:00",
     "firstSeen": "2026-12-04T16:28:06.727081+00:00",
-    "lastSeen": "2026-12-05T12:35:18.439254+00:00",
+    "lastSeen": "2026-12-05T13:48:36.244210+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -159,7 +213,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-04T15:37:59+00:00",
     "firstSeen": "2026-12-04T16:28:07.740918+00:00",
-    "lastSeen": "2026-12-05T12:35:18.439842+00:00",
+    "lastSeen": "2026-12-05T13:48:36.245472+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -301,7 +355,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-02T12:03:09+00:00",
     "firstSeen": "2026-12-02T14:16:34.271444+00:00",
-    "lastSeen": "2026-12-05T12:35:18.439351+00:00",
+    "lastSeen": "2026-12-05T13:48:36.244331+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1898,60 +1952,6 @@
     "translationVersion": "",
     "displayLanguage": "original",
     "engineVersion": "7.3"
-  },
-  {
-    "id": "a04ed316c874fe553acf",
-    "title": "All done deals from September-November 2026",
-    "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-    "originalTitle": "All done deals from September-November 2026",
-    "originalSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-    "originalLanguage": "en",
-    "displayLanguage": "original",
-    "source": "BBC Sport",
-    "domain": "www.bbc.co.uk",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-19T17:54:30+00:00",
-    "collectedAt": "2026-11-06T21:35:13+00:00",
-    "player": "",
-    "currentClub": "",
-    "destination": "",
-    "status": "Rumor",
-    "suggestedStatus": "Rumor",
-    "relevance": 20,
-    "classificationReasons": [
-      "Sinal de transferência no resumo"
-    ],
-    "detectedPlayers": [],
-    "editorApproved": false,
-    "editorStatus": "Por verificar",
-    "editorNotes": "",
-    "independentSources": [
-      "BBC Sport"
-    ],
-    "engineVersion": "7.3",
-    "sourceCount": 1,
-    "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-05T12:35:18.439811+00:00",
-    "verification": "Aguarda verificação editorial.",
-    "classification": "Notícia de transferências",
-    "transferRelevance": 20,
-    "detectedClubs": [],
-    "translatedTitle": "All done deals from September-November 2026",
-    "translatedSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-    "phase": "Rumor",
-    "verificationStatus": "Por verificar",
-    "regions": [
-      "Inglaterra"
-    ],
-    "league": "Inglaterra",
-    "sourceLinks": [
-      {
-        "source": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss"
-      }
-    ],
-    "translationStatus": "failed",
-    "translationVersion": ""
   },
   {
     "id": "569a4293e263e0650660",
