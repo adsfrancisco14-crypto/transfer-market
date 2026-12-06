@@ -1,5 +1,54 @@
 [
   {
+    "id": "1a8c162622c312c4078a",
+    "title": "Celtic not considering Hassan sale - gossip",
+    "summary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+    "originalTitle": "Celtic not considering Hassan sale - gossip",
+    "originalSummary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+    "translatedTitle": "Celtic not considering Hassan sale - gossip",
+    "translatedSummary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-06T09:11:39+00:00",
+    "firstSeen": "2026-12-06T13:21:52.358060+00:00",
+    "lastSeen": "2026-12-06T13:21:52.358064+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Barcelona"
+    ],
+    "regions": [
+      "Espanha"
+    ],
+    "league": "Espanha",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "a04ed316c874fe553acf",
     "title": "All done deals from September-December 2026",
     "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
@@ -31,7 +80,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-06T04:07:11.628374+00:00",
+    "lastSeen": "2026-12-06T13:21:53.234512+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
