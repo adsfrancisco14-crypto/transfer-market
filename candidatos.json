@@ -1,5 +1,99 @@
 [
   {
+    "id": "e4b5055ba043b531a94e",
+    "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "originalTitle": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+    "originalSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "translatedTitle": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+    "translatedSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+    "date": "2026-12-08T22:30:00+00:00",
+    "firstSeen": "2026-12-08T23:46:01.379970+00:00",
+    "lastSeen": "2026-12-08T23:46:01.379973+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Liverpool"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "1e9a1646872b5e428c94",
+    "title": "Keane in talks over New York City FC head coach job",
+    "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+    "originalTitle": "Keane in talks over New York City FC head coach job",
+    "originalSummary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+    "translatedTitle": "Keane in talks over New York City FC head coach job",
+    "translatedSummary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-08T18:38:32+00:00",
+    "firstSeen": "2026-12-08T23:45:59.496844+00:00",
+    "lastSeen": "2026-12-08T23:45:59.496848+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 60,
+    "relevance": 60,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Referência a negociações"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "6f2c4b292c6c4031e75a",
     "title": "Arteta defends Arsenal's winless run amid calls for January signings",
     "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
@@ -179,7 +273,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-08T12:34:01.248199+00:00",
+    "lastSeen": "2026-12-08T23:46:02.325084+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
