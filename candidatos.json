@@ -1,5 +1,99 @@
 [
   {
+    "id": "927975cda7a0bbc28b04",
+    "title": "Papers: Man Utd not expecting director of football to be in place for January",
+    "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "originalTitle": "Papers: Man Utd not expecting director of football to be in place for January",
+    "originalSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "translatedTitle": "Papers: Man Utd not expecting director of football to be in place for January",
+    "translatedSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
+    "date": "2026-12-09T23:22:00+00:00",
+    "firstSeen": "2026-12-09T23:38:22.938447+00:00",
+    "lastSeen": "2026-12-09T23:38:22.938449+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 20,
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "3788f1b145c5dec33d88",
+    "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "originalTitle": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "originalSummary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "translatedTitle": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "translatedSummary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-09T22:40:46+00:00",
+    "firstSeen": "2026-12-09T23:38:20.822825+00:00",
+    "lastSeen": "2026-12-09T23:38:20.822828+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "6b5901f58a872e67afcb",
     "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
     "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
@@ -324,7 +418,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-09T08:29:30.680712+00:00",
+    "lastSeen": "2026-12-09T23:38:24.012302+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
