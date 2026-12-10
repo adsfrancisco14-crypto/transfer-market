@@ -1,5 +1,103 @@
 [
   {
+    "id": "a39ccc61862549b794df",
+    "title": "Emery signs new Villa deal until 2031",
+    "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+    "originalTitle": "Emery signs new Villa deal until 2031",
+    "originalSummary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+    "translatedTitle": "Emery signs new Villa deal until 2031",
+    "translatedSummary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-10T11:03:43+00:00",
+    "firstSeen": "2026-12-10T11:33:55.205062+00:00",
+    "lastSeen": "2026-12-10T11:33:55.205065+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Aston Villa"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "a8da138eabdcf48d2e06",
+    "title": "Emery signs new long-term Aston Villa deal",
+    "summary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal at the club.",
+    "originalTitle": "Emery signs new long-term Aston Villa deal",
+    "originalSummary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal at the club.",
+    "translatedTitle": "Emery signs new long-term Aston Villa deal",
+    "translatedSummary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal at the club.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+    "date": "2026-12-10T10:41:00+00:00",
+    "firstSeen": "2026-12-10T11:33:59.033411+00:00",
+    "lastSeen": "2026-12-10T11:33:59.033413+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Aston Villa"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "927975cda7a0bbc28b04",
     "title": "Papers: Man Utd not expecting director of football to be in place for January",
     "summary": "The top stories and transfer rumours from Thursday's newspapers...",
@@ -56,7 +154,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-09T22:40:46+00:00",
     "firstSeen": "2026-12-09T23:38:20.822825+00:00",
-    "lastSeen": "2026-12-09T23:38:20.822828+00:00",
+    "lastSeen": "2026-12-10T11:34:00.292053+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -418,7 +516,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-09T23:38:24.012302+00:00",
+    "lastSeen": "2026-12-10T11:34:00.292224+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
