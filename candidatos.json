@@ -1,5 +1,54 @@
 [
   {
+    "id": "af808bbfb414f59d1ea4",
+    "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+    "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+    "originalTitle": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+    "originalSummary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+    "translatedTitle": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+    "translatedSummary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-10T13:00:11+00:00",
+    "firstSeen": "2026-12-11T04:45:12.146798+00:00",
+    "lastSeen": "2026-12-11T04:45:12.146801+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "a39ccc61862549b794df",
     "title": "Emery signs new Villa deal until 2031",
     "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-10T11:03:43+00:00",
     "firstSeen": "2026-12-10T11:33:55.205062+00:00",
-    "lastSeen": "2026-12-10T11:33:55.205065+00:00",
+    "lastSeen": "2026-12-11T04:45:15.704328+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -133,6 +182,55 @@
       {
         "source": "Sky Sports",
         "url": "https://www.skysports.com/football/news/12040/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "62a85df1565be7bb267b",
+    "title": "Papers: Arsenal drop Vini Jr move",
+    "summary": "The top stories and transfer rumours from Friday’s newspapers...",
+    "originalTitle": "Papers: Arsenal drop Vini Jr move",
+    "originalSummary": "The top stories and transfer rumours from Friday’s newspapers...",
+    "translatedTitle": "Papers: Arsenal drop Vini Jr move",
+    "translatedSummary": "The top stories and transfer rumours from Friday’s newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+    "date": "2026-12-09T23:22:00+00:00",
+    "firstSeen": "2026-12-11T04:45:14.706757+00:00",
+    "lastSeen": "2026-12-11T04:45:14.706759+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk"
       }
     ],
     "sourceCount": 1,
@@ -516,7 +614,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-10T11:34:00.292224+00:00",
+    "lastSeen": "2026-12-11T04:45:15.704534+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
