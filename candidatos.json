@@ -1,5 +1,55 @@
 [
   {
+    "id": "14c08a731092a1e160a7",
+    "title": "Papers: Arsenal hold further talks over Brazilian teenager",
+    "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "originalTitle": "Papers: Arsenal hold further talks over Brazilian teenager",
+    "originalSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "translatedTitle": "Papers: Arsenal hold further talks over Brazilian teenager",
+    "translatedSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+    "date": "2026-12-11T23:40:00+00:00",
+    "firstSeen": "2026-12-12T11:20:21.890495+00:00",
+    "lastSeen": "2026-12-12T11:20:21.890498+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 50,
+    "relevance": 50,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Referência a negociações",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "e306282f1a85a88671fa",
     "title": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
     "summary": "",
@@ -61,7 +111,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-11T07:45:43+00:00",
     "firstSeen": "2026-12-11T21:28:39.392129+00:00",
-    "lastSeen": "2026-12-11T21:28:39.392132+00:00",
+    "lastSeen": "2026-12-12T11:20:22.743710+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -712,7 +762,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-11T21:28:41.391604+00:00",
+    "lastSeen": "2026-12-12T11:20:22.744247+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
