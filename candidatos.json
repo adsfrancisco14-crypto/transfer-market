@@ -1,5 +1,54 @@
 [
   {
+    "id": "6d2f8108758e48b251d2",
+    "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+    "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "originalTitle": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+    "originalSummary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "translatedTitle": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+    "translatedSummary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
+    "date": "2026-12-12T22:10:00+00:00",
+    "firstSeen": "2026-12-13T03:04:33.042677+00:00",
+    "lastSeen": "2026-12-13T03:04:33.042679+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "14c08a731092a1e160a7",
     "title": "Papers: Arsenal hold further talks over Brazilian teenager",
     "summary": "The top stories and transfer rumours from Saturday's newspapers...",
@@ -762,7 +811,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-12T11:20:22.744247+00:00",
+    "lastSeen": "2026-12-13T03:04:34.085548+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
