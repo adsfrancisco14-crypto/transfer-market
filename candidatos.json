@@ -1,5 +1,105 @@
 [
   {
+    "id": "60c1d7115d1f33c6b90a",
+    "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+    "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+    "originalTitle": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+    "originalSummary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+    "translatedTitle": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+    "translatedSummary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-14T23:43:46+00:00",
+    "firstSeen": "2026-12-15T03:32:30.724767+00:00",
+    "lastSeen": "2026-12-15T03:32:30.724771+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Tottenham"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "ec4821b6aaf067381922",
+    "title": "Papers: PSG join race for Arsenal target Nusa",
+    "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+    "originalTitle": "Papers: PSG join race for Arsenal target Nusa",
+    "originalSummary": "The top stories and transfer rumours from Tuesday's newspapers...",
+    "translatedTitle": "Papers: PSG join race for Arsenal target Nusa",
+    "translatedSummary": "The top stories and transfer rumours from Tuesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+    "date": "2026-12-14T17:18:00+00:00",
+    "firstSeen": "2026-12-15T03:32:32.431966+00:00",
+    "lastSeen": "2026-12-15T03:32:32.431969+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal",
+      "PSG"
+    ],
+    "regions": [
+      "Inglaterra",
+      "França"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "6d2f8108758e48b251d2",
     "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
     "summary": "The top stories and transfer rumours from Sunday's newspapers...",
@@ -811,7 +911,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-14T07:08:31.097235+00:00",
+    "lastSeen": "2026-12-15T03:32:33.233886+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
