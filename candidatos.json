@@ -1,5 +1,49 @@
 [
   {
+    "id": "bdd3acaa4e95fcd97a92",
+    "title": "Papers: Man Utd ponder £70m move for Championship striker",
+    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "originalTitle": "Papers: Man Utd ponder £70m move for Championship striker",
+    "originalSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "translatedTitle": "Papers: Man Utd ponder £70m move for Championship striker",
+    "translatedSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk",
+    "date": "2026-12-15T16:13:00+00:00",
+    "firstSeen": "2026-12-15T23:48:23.946902+00:00",
+    "lastSeen": "2026-12-15T23:48:23.946906+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 20,
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13624147/man-utd-transfer-news-middlesbrough-striker-will-lankshear-monitored-ahead-of-70m-january-move-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "60c1d7115d1f33c6b90a",
     "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
     "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
@@ -12,7 +56,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-14T23:43:46+00:00",
     "firstSeen": "2026-12-15T03:32:30.724767+00:00",
-    "lastSeen": "2026-12-15T03:32:30.724771+00:00",
+    "lastSeen": "2026-12-15T23:48:24.744849+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -911,7 +955,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-15T03:32:33.233886+00:00",
+    "lastSeen": "2026-12-15T23:48:24.745480+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
