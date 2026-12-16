@@ -1,5 +1,54 @@
 [
   {
+    "id": "e9439228653d21588426",
+    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "originalTitle": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "originalSummary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "translatedTitle": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "translatedSummary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-16T19:05:54+00:00",
+    "firstSeen": "2026-12-16T20:01:37.157305+00:00",
+    "lastSeen": "2026-12-16T20:01:37.157308+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester City"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "bdd3acaa4e95fcd97a92",
     "title": "Papers: Man Utd ponder £70m move for Championship striker",
     "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
@@ -955,7 +1004,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-16T10:32:05.405451+00:00",
+    "lastSeen": "2026-12-16T20:01:39.176038+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
