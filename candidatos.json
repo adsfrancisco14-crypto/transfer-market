@@ -12,7 +12,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-16T23:24:15+00:00",
     "firstSeen": "2026-12-17T01:24:06.950871+00:00",
-    "lastSeen": "2026-12-17T07:28:23.102377+00:00",
+    "lastSeen": "2026-12-17T14:31:43.559461+00:00",
     "status": "Negociações",
     "suggestedStatus": "Negociações",
     "phase": "Negociações",
@@ -67,7 +67,7 @@
     "url": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
     "date": "2026-12-16T23:00:00+00:00",
     "firstSeen": "2026-12-17T01:24:09.208495+00:00",
-    "lastSeen": "2026-12-17T07:28:23.103057+00:00",
+    "lastSeen": "2026-12-17T14:31:43.569260+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -116,7 +116,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-16T19:05:54+00:00",
     "firstSeen": "2026-12-16T20:01:37.157305+00:00",
-    "lastSeen": "2026-12-17T07:28:23.102519+00:00",
+    "lastSeen": "2026-12-17T14:31:43.559544+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -144,6 +144,55 @@
       {
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "295d763ce5af4d705e8c",
+    "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+    "summary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+    "originalTitle": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+    "originalSummary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+    "translatedTitle": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+    "translatedSummary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
+    "date": "2026-12-16T11:00:00+00:00",
+    "firstSeen": "2026-12-17T14:31:42.063448+00:00",
+    "lastSeen": "2026-12-17T14:31:42.063450+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed"
       }
     ],
     "sourceCount": 1,
@@ -1108,7 +1157,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-17T07:28:23.103015+00:00",
+    "lastSeen": "2026-12-17T14:31:43.559933+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
