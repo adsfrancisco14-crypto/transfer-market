@@ -1,5 +1,56 @@
 [
   {
+    "id": "c5c40f9717388ae43fc8",
+    "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+    "summary": "The top stories and transfer rumours from Friday's newspapers...",
+    "originalTitle": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+    "originalSummary": "The top stories and transfer rumours from Friday's newspapers...",
+    "translatedTitle": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+    "translatedSummary": "The top stories and transfer rumours from Friday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+    "date": "2026-12-17T23:52:00+00:00",
+    "firstSeen": "2026-12-18T01:52:37.166135+00:00",
+    "lastSeen": "2026-12-18T01:52:37.166138+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Inter",
+      "Sporting"
+    ],
+    "regions": [
+      "Itália",
+      "Portugal"
+    ],
+    "league": "Itália",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "aaf65d2b03c0630a1ebe",
     "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
     "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
@@ -116,7 +167,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-16T19:05:54+00:00",
     "firstSeen": "2026-12-16T20:01:37.157305+00:00",
-    "lastSeen": "2026-12-17T22:56:15.609020+00:00",
+    "lastSeen": "2026-12-18T01:52:37.997915+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1157,7 +1208,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-17T22:56:15.609459+00:00",
+    "lastSeen": "2026-12-18T01:52:37.998430+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
