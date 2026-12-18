@@ -1,5 +1,152 @@
 [
   {
+    "id": "e67afce8a5e0e910e037",
+    "title": "Arsenal latest: Arteta confirms Odegaard contract talks",
+    "summary": "",
+    "originalTitle": "Arsenal latest: Arteta confirms Odegaard contract talks",
+    "originalSummary": "",
+    "translatedTitle": "Arsenal latest: Arteta confirms Odegaard contract talks",
+    "translatedSummary": "",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-18T13:55:00+00:00",
+    "firstSeen": "2026-11-17T09:48:15.165048+00:00",
+    "lastSeen": "2026-12-18T14:14:17.869746+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "2259a78e77e3a14c0b9f",
+    "title": "Players will be happy to join Man City - Maresca",
+    "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+    "originalTitle": "Players will be happy to join Man City - Maresca",
+    "originalSummary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+    "translatedTitle": "Players will be happy to join Man City - Maresca",
+    "translatedSummary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T12:29:26+00:00",
+    "firstSeen": "2026-12-18T14:14:14.553436+00:00",
+    "lastSeen": "2026-12-18T14:14:14.553440+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester City"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "e89488b2884606f53e7c",
+    "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+    "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+    "originalTitle": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+    "originalSummary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+    "translatedTitle": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+    "translatedSummary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+    "date": "2026-12-18T11:30:00+00:00",
+    "firstSeen": "2026-12-18T14:14:16.860744+00:00",
+    "lastSeen": "2026-12-18T14:14:16.860747+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "c5c40f9717388ae43fc8",
     "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
     "summary": "The top stories and transfer rumours from Friday's newspapers...",
@@ -1208,7 +1355,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-18T07:29:46.510679+00:00",
+    "lastSeen": "2026-12-18T14:14:17.869688+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
@@ -3367,56 +3514,6 @@
       {
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6ge39lgyzzzo?at_medium=RSS&at_campaign=rss"
-      }
-    ],
-    "sourceCount": 1,
-    "translationStatus": "failed",
-    "translationVersion": "",
-    "displayLanguage": "original",
-    "engineVersion": "7.3"
-  },
-  {
-    "id": "e67afce8a5e0e910e037",
-    "title": "Arsenal latest: 'Agreement reached over new Raya contract'",
-    "summary": "",
-    "originalTitle": "Arsenal latest: 'Agreement reached over new Raya contract'",
-    "originalSummary": "",
-    "translatedTitle": "Arsenal latest: 'Agreement reached over new Raya contract'",
-    "translatedSummary": "",
-    "source": "Sky Sports",
-    "domain": "www.skysports.com",
-    "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-11-17T09:15:00+00:00",
-    "firstSeen": "2026-11-17T09:48:15.165048+00:00",
-    "lastSeen": "2026-11-17T14:46:05.945245+00:00",
-    "status": "Acordo próximo",
-    "suggestedStatus": "Acordo próximo",
-    "phase": "Acordo próximo",
-    "editorStatus": "Por verificar",
-    "verification": "Por verificar",
-    "verificationStatus": "Por verificar",
-    "transferRelevance": 65,
-    "relevance": 65,
-    "classificationReasons": [
-      "Sinal de transferência no título",
-      "Possível acordo",
-      "Clube identificado"
-    ],
-    "player": "",
-    "detectedPlayers": [],
-    "currentClub": "",
-    "destination": "",
-    "detectedClubs": [
-      "Arsenal"
-    ],
-    "regions": [
-      "Inglaterra"
-    ],
-    "league": "Inglaterra",
-    "sourceLinks": [
-      {
-        "source": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
       }
     ],
     "sourceCount": 1,
