@@ -1,5 +1,55 @@
 [
   {
+    "id": "8d1e8302a9786dc3806e",
+    "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+    "summary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+    "originalTitle": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+    "originalSummary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+    "translatedTitle": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+    "translatedSummary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+    "date": "2026-12-18T14:18:00+00:00",
+    "firstSeen": "2026-12-18T18:55:13.691653+00:00",
+    "lastSeen": "2026-12-18T18:55:13.691657+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 50,
+    "relevance": 50,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Referência a negociações",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "e67afce8a5e0e910e037",
     "title": "Arsenal latest: Arteta confirms Odegaard contract talks",
     "summary": "",
@@ -61,7 +111,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-18T12:29:26+00:00",
     "firstSeen": "2026-12-18T14:14:14.553436+00:00",
-    "lastSeen": "2026-12-18T14:14:14.553440+00:00",
+    "lastSeen": "2026-12-18T18:55:14.670471+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1355,7 +1405,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-18T14:14:17.869688+00:00",
+    "lastSeen": "2026-12-18T18:55:14.671501+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
