@@ -1,5 +1,54 @@
 [
   {
+    "id": "3824df29a3f7f1952010",
+    "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+    "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "originalTitle": "Papers: Man Utd and Arsenal in race to sign Watkins",
+    "originalSummary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "translatedTitle": "Papers: Man Utd and Arsenal in race to sign Watkins",
+    "translatedSummary": "The top stories and transfer rumours from Sunday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+    "date": "2026-12-19T22:30:00+00:00",
+    "firstSeen": "2026-12-19T23:14:23.844089+00:00",
+    "lastSeen": "2026-12-19T23:14:23.844093+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "71ffaf683842eefada64",
     "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
     "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
@@ -1457,7 +1506,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-19T20:24:28.677922+00:00",
+    "lastSeen": "2026-12-19T23:14:24.716050+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
