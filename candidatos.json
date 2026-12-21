@@ -1,5 +1,103 @@
 [
   {
+    "id": "c9bfc5e1f6446db71e0f",
+    "title": "Burnley under transfer embargo for late accounts",
+    "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+    "originalTitle": "Burnley under transfer embargo for late accounts",
+    "originalSummary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+    "translatedTitle": "Burnley under transfer embargo for late accounts",
+    "translatedSummary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T19:03:41+00:00",
+    "firstSeen": "2026-12-21T21:45:25.200800+00:00",
+    "lastSeen": "2026-12-21T21:45:25.200803+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Burnley"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "44520c54d9b3763c108e",
+    "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "originalTitle": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "originalSummary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "translatedTitle": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "translatedSummary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21T14:14:15+00:00",
+    "firstSeen": "2026-12-21T21:45:24.313313+00:00",
+    "lastSeen": "2026-12-21T21:45:24.313316+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "f055d8bcc4ffa7947f48",
     "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
     "summary": "The top stories and transfer rumours from Monday's newspapers...",
@@ -1604,7 +1702,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-21T13:23:56.705754+00:00",
+    "lastSeen": "2026-12-21T21:45:27.107300+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
