@@ -1,5 +1,54 @@
 [
   {
+    "id": "f055d8bcc4ffa7947f48",
+    "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+    "summary": "The top stories and transfer rumours from Monday's newspapers...",
+    "originalTitle": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+    "originalSummary": "The top stories and transfer rumours from Monday's newspapers...",
+    "translatedTitle": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+    "translatedSummary": "The top stories and transfer rumours from Monday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+    "date": "2026-12-20T22:45:00+00:00",
+    "firstSeen": "2026-12-21T00:03:14.297864+00:00",
+    "lastSeen": "2026-12-21T00:03:14.297868+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Liverpool"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "3e720d48e33f8ba0a45e",
     "title": "Man Utd's January signings need 'mentality for a relegation battle'",
     "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
@@ -1555,7 +1604,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-20T20:56:04.278618+00:00",
+    "lastSeen": "2026-12-21T00:03:15.269260+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
