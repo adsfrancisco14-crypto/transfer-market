@@ -1,5 +1,100 @@
 [
   {
+    "id": "15e67a8f730763ee6e23",
+    "title": "Every Premier League club's January transfer plans revealed",
+    "summary": "",
+    "originalTitle": "Every Premier League club's January transfer plans revealed",
+    "originalSummary": "",
+    "translatedTitle": "Every Premier League club's January transfer plans revealed",
+    "translatedSummary": "",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+    "date": "2026-12-22T13:51:00+00:00",
+    "firstSeen": "2026-12-22T17:15:30.521960+00:00",
+    "lastSeen": "2026-12-22T17:15:30.521964+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 35,
+    "relevance": 35,
+    "classificationReasons": [
+      "Sinal de transferência no título"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "ed5a6156b70176f20b1e",
+    "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+    "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+    "originalTitle": "Richarlison agrees to join Trabzonspor from Tottenham",
+    "originalSummary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+    "translatedTitle": "Richarlison agrees to join Trabzonspor from Tottenham",
+    "translatedSummary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22T13:27:14+00:00",
+    "firstSeen": "2026-12-22T17:15:26.365424+00:00",
+    "lastSeen": "2026-12-22T17:15:26.365429+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Tottenham"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "04a1eb71333c3c74325f",
     "title": "Papers: Man Utd set to revive interest in Premier League defender",
     "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
@@ -59,7 +154,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-21T19:03:41+00:00",
     "firstSeen": "2026-12-21T21:45:25.200800+00:00",
-    "lastSeen": "2026-12-22T09:44:40.999936+00:00",
+    "lastSeen": "2026-12-22T17:15:31.024952+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -108,7 +203,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-21T14:14:15+00:00",
     "firstSeen": "2026-12-21T21:45:24.313313+00:00",
-    "lastSeen": "2026-12-22T09:44:40.999832+00:00",
+    "lastSeen": "2026-12-22T17:15:31.024834+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1749,7 +1844,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-22T09:44:41.000707+00:00",
+    "lastSeen": "2026-12-22T17:15:31.025737+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
