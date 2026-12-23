@@ -1,5 +1,98 @@
 [
   {
+    "id": "7e3782b251ffe2315295",
+    "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+    "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "originalTitle": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+    "originalSummary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "translatedTitle": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+    "translatedSummary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23T11:14:22+00:00",
+    "firstSeen": "2026-12-23T16:12:02.477449+00:00",
+    "lastSeen": "2026-12-23T16:12:08.428216+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 20,
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "455ee9783e297fabfe5d",
+    "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+    "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+    "originalTitle": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+    "originalSummary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+    "translatedTitle": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+    "translatedSummary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+    "date": "2026-12-23T10:44:00+00:00",
+    "firstSeen": "2026-12-23T16:12:07.576382+00:00",
+    "lastSeen": "2026-12-23T16:12:07.576385+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester City"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "a9da5cce67b95bcf2576",
     "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
     "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
@@ -61,7 +154,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22T19:46:42+00:00",
     "firstSeen": "2026-12-22T22:14:47.895085+00:00",
-    "lastSeen": "2026-12-23T08:56:37.714473+00:00",
+    "lastSeen": "2026-12-23T16:12:08.427436+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -156,7 +249,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22T13:27:14+00:00",
     "firstSeen": "2026-12-22T17:15:26.365424+00:00",
-    "lastSeen": "2026-12-23T08:56:37.714560+00:00",
+    "lastSeen": "2026-12-23T16:12:08.427526+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1942,7 +2035,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-23T08:56:37.715340+00:00",
+    "lastSeen": "2026-12-23T16:12:08.428171+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
