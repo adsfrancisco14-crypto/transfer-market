@@ -1,5 +1,54 @@
 [
   {
+    "id": "a9da5cce67b95bcf2576",
+    "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "originalTitle": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+    "originalSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "translatedTitle": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+    "translatedSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+    "date": "2026-12-22T22:51:00+00:00",
+    "firstSeen": "2026-12-23T02:22:10.203225+00:00",
+    "lastSeen": "2026-12-23T02:22:10.203227+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Espanyol"
+    ],
+    "regions": [
+      "Espanha"
+    ],
+    "league": "Espanha",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "57a343d66d321d066a12",
     "title": "Man Utd consider move for England striker Toney",
     "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22T19:46:42+00:00",
     "firstSeen": "2026-12-22T22:14:47.895085+00:00",
-    "lastSeen": "2026-12-22T22:14:47.895089+00:00",
+    "lastSeen": "2026-12-23T02:22:11.313545+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -107,7 +156,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22T13:27:14+00:00",
     "firstSeen": "2026-12-22T17:15:26.365424+00:00",
-    "lastSeen": "2026-12-22T22:14:52.401354+00:00",
+    "lastSeen": "2026-12-23T02:22:11.313635+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -203,7 +252,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-21T19:03:41+00:00",
     "firstSeen": "2026-12-21T21:45:25.200800+00:00",
-    "lastSeen": "2026-12-22T22:14:52.401485+00:00",
+    "lastSeen": "2026-12-23T02:22:11.313730+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -252,7 +301,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-21T14:14:15+00:00",
     "firstSeen": "2026-12-21T21:45:24.313313+00:00",
-    "lastSeen": "2026-12-22T22:14:52.401437+00:00",
+    "lastSeen": "2026-12-23T02:22:11.313698+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1893,7 +1942,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-22T22:14:52.402096+00:00",
+    "lastSeen": "2026-12-23T02:22:11.314224+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
