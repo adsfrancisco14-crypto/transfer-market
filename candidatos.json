@@ -1,5 +1,107 @@
 [
   {
+    "id": "c6ec69ada48f5b89a294",
+    "title": "Liverpool favour Fajardo as new technical director",
+    "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "originalTitle": "Liverpool favour Fajardo as new technical director",
+    "originalSummary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "translatedTitle": "Liverpool favour Fajardo as new technical director",
+    "translatedSummary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-24T12:01:03+00:00",
+    "firstSeen": "2026-12-24T15:13:59.880233+00:00",
+    "lastSeen": "2026-12-24T15:13:59.880236+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Liverpool",
+      "Real Betis",
+      "Sporting"
+    ],
+    "regions": [
+      "Inglaterra",
+      "Espanha",
+      "Portugal"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "e306282f1a85a88671fa",
+    "title": "Chelsea latest: Penders signs contract extension",
+    "summary": "",
+    "originalTitle": "Chelsea latest: Penders signs contract extension",
+    "originalSummary": "",
+    "translatedTitle": "Chelsea latest: Penders signs contract extension",
+    "translatedSummary": "",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-24T11:38:00+00:00",
+    "firstSeen": "2026-12-11T21:28:40.863686+00:00",
+    "lastSeen": "2026-12-24T15:14:04.782945+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Chelsea"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "ad73cad251c3fec5ded9",
     "title": "Oxford given January transfer fee restriction",
     "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
@@ -12,7 +114,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-23T16:07:33+00:00",
     "firstSeen": "2026-12-23T21:18:38.400652+00:00",
-    "lastSeen": "2026-12-24T07:51:34.702068+00:00",
+    "lastSeen": "2026-12-24T15:14:04.782478+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -56,7 +158,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-23T11:14:22+00:00",
     "firstSeen": "2026-12-23T16:12:02.477449+00:00",
-    "lastSeen": "2026-12-24T07:51:34.703604+00:00",
+    "lastSeen": "2026-12-24T15:14:04.782923+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -1367,55 +1469,6 @@
     "engineVersion": "7.3"
   },
   {
-    "id": "e306282f1a85a88671fa",
-    "title": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
-    "summary": "",
-    "originalTitle": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
-    "originalSummary": "",
-    "translatedTitle": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
-    "translatedSummary": "",
-    "source": "Sky Sports",
-    "domain": "www.skysports.com",
-    "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "date": "2026-12-11T13:58:00+00:00",
-    "firstSeen": "2026-12-11T21:28:40.863686+00:00",
-    "lastSeen": "2026-12-11T21:28:40.863689+00:00",
-    "status": "Rumor",
-    "suggestedStatus": "Rumor",
-    "phase": "Rumor",
-    "editorStatus": "Por verificar",
-    "verification": "Por verificar",
-    "verificationStatus": "Por verificar",
-    "transferRelevance": 40,
-    "relevance": 40,
-    "classificationReasons": [
-      "Sinal de transferência no título",
-      "Clube identificado"
-    ],
-    "player": "",
-    "detectedPlayers": [],
-    "currentClub": "",
-    "destination": "",
-    "detectedClubs": [
-      "Chelsea"
-    ],
-    "regions": [
-      "Inglaterra"
-    ],
-    "league": "Inglaterra",
-    "sourceLinks": [
-      {
-        "source": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      }
-    ],
-    "sourceCount": 1,
-    "translationStatus": "failed",
-    "translationVersion": "",
-    "displayLanguage": "original",
-    "engineVersion": "7.3"
-  },
-  {
     "id": "8b5023e84026b765beca",
     "title": "Have Newcastle made a mistake letting Woltemade go?",
     "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
@@ -2079,7 +2132,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-24T07:51:34.703550+00:00",
+    "lastSeen": "2026-12-24T15:14:04.782898+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
