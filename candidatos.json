@@ -10,9 +10,9 @@
     "source": "BBC Sport",
     "domain": "www.bbc.co.uk",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-26T15:56:53+00:00",
+    "date": "2026-12-26T18:55:02+00:00",
     "firstSeen": "2026-12-26T16:39:49.124290+00:00",
-    "lastSeen": "2026-12-26T16:39:49.124295+00:00",
+    "lastSeen": "2026-12-26T20:26:44.320603+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -40,6 +40,55 @@
       {
         "source": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "b582805c2dd0d94c0868",
+    "title": "Garnacho wants to leave Villa in January - Emery",
+    "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+    "originalTitle": "Garnacho wants to leave Villa in January - Emery",
+    "originalSummary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+    "translatedTitle": "Garnacho wants to leave Villa in January - Emery",
+    "translatedSummary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26T16:51:39+00:00",
+    "firstSeen": "2026-12-26T20:26:42.703935+00:00",
+    "lastSeen": "2026-12-26T20:26:42.703938+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Aston Villa"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "sourceCount": 1,
@@ -2231,7 +2280,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-26T16:39:52.386847+00:00",
+    "lastSeen": "2026-12-26T20:26:44.338509+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
