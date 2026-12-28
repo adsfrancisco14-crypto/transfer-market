@@ -1,5 +1,55 @@
 [
   {
+    "id": "65e7f24a6c69fc8aea22",
+    "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+    "summary": "The top stories and transfer rumours from Monday's newspapers...",
+    "originalTitle": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+    "originalSummary": "The top stories and transfer rumours from Monday's newspapers...",
+    "translatedTitle": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+    "translatedSummary": "The top stories and transfer rumours from Monday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+    "date": "2026-12-27T22:00:00+00:00",
+    "firstSeen": "2026-12-28T01:26:21.318314+00:00",
+    "lastSeen": "2026-12-28T01:26:21.318317+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 30,
+    "relevance": 30,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Inter",
+      "Milan"
+    ],
+    "regions": [
+      "Itália"
+    ],
+    "league": "Itália",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "459db9c7e16e257af448",
     "title": "Pochettino wants Man Utd players to ignore transfer rumours",
     "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
@@ -61,7 +111,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-26T16:51:39+00:00",
     "firstSeen": "2026-12-26T20:26:42.703935+00:00",
-    "lastSeen": "2026-12-27T21:26:02.717725+00:00",
+    "lastSeen": "2026-12-28T01:26:22.105932+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2280,7 +2330,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-27T21:26:02.719467+00:00",
+    "lastSeen": "2026-12-28T01:26:22.106745+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
