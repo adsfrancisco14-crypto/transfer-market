@@ -1,5 +1,54 @@
 [
   {
+    "id": "3b96ce4782c998134f4a",
+    "title": "Man Utd transfer stance could open door to Amad exit",
+    "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+    "originalTitle": "Man Utd transfer stance could open door to Amad exit",
+    "originalSummary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+    "translatedTitle": "Man Utd transfer stance could open door to Amad exit",
+    "translatedSummary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-28T17:25:57+00:00",
+    "firstSeen": "2026-12-28T19:19:10.473346+00:00",
+    "lastSeen": "2026-12-28T19:19:10.473349+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "65e7f24a6c69fc8aea22",
     "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
     "summary": "The top stories and transfer rumours from Monday's newspapers...",
@@ -2330,7 +2379,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-28T08:28:37.369562+00:00",
+    "lastSeen": "2026-12-28T19:19:12.918280+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
