@@ -1,5 +1,98 @@
 [
   {
+    "id": "9ce4ecf2b8eea4b4a4e7",
+    "title": "The potential striker signings that could save a club's season",
+    "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+    "originalTitle": "The potential striker signings that could save a club's season",
+    "originalSummary": "BBC Sport looks at some of the strikers who could be available this January.",
+    "translatedTitle": "The potential striker signings that could save a club's season",
+    "translatedSummary": "BBC Sport looks at some of the strikers who could be available this January.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T08:21:46+00:00",
+    "firstSeen": "2026-12-29T09:59:25.298085+00:00",
+    "lastSeen": "2026-12-29T09:59:25.298088+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 35,
+    "relevance": 35,
+    "classificationReasons": [
+      "Sinal de transferência no título"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "456e6cc0a55aec8329a4",
+    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "originalTitle": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "originalSummary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "translatedTitle": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "translatedSummary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-29T06:53:11+00:00",
+    "firstSeen": "2026-12-29T09:59:25.993215+00:00",
+    "lastSeen": "2026-12-29T09:59:25.993219+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "3b96ce4782c998134f4a",
     "title": "Man Utd transfer stance could open door to Amad exit",
     "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
@@ -12,7 +105,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-28T17:25:57+00:00",
     "firstSeen": "2026-12-28T19:19:10.473346+00:00",
-    "lastSeen": "2026-12-29T02:32:10.899259+00:00",
+    "lastSeen": "2026-12-29T09:59:28.507182+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2379,7 +2472,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-29T02:32:10.899984+00:00",
+    "lastSeen": "2026-12-29T09:59:28.507741+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
