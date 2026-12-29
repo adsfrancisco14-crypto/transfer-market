@@ -1,5 +1,54 @@
 [
   {
+    "id": "1b38e64545d2d07d8f19",
+    "title": "Man Utd latest: Juventus defender on January transfer shortlist",
+    "summary": "",
+    "originalTitle": "Man Utd latest: Juventus defender on January transfer shortlist",
+    "originalSummary": "",
+    "translatedTitle": "Man Utd latest: Juventus defender on January transfer shortlist",
+    "translatedSummary": "",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "date": "2026-12-29T18:42:00+00:00",
+    "firstSeen": "2026-12-29T22:56:08.705275+00:00",
+    "lastSeen": "2026-12-29T22:56:08.705277+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Juventus"
+    ],
+    "regions": [
+      "Itália"
+    ],
+    "league": "Itália",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "9ce4ecf2b8eea4b4a4e7",
     "title": "The potential striker signings that could save a club's season",
     "summary": "BBC Sport looks at some of the strikers who could be available this January.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2026-12-29T17:45:32.058104+00:00",
+    "lastSeen": "2026-12-29T22:56:09.152341+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -56,7 +105,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T06:53:11+00:00",
     "firstSeen": "2026-12-29T09:59:25.993215+00:00",
-    "lastSeen": "2026-12-29T17:45:32.058203+00:00",
+    "lastSeen": "2026-12-29T22:56:09.152424+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -105,7 +154,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-28T17:25:57+00:00",
     "firstSeen": "2026-12-28T19:19:10.473346+00:00",
-    "lastSeen": "2026-12-29T17:45:32.058256+00:00",
+    "lastSeen": "2026-12-29T22:56:09.152460+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2472,7 +2521,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-29T17:45:32.058985+00:00",
+    "lastSeen": "2026-12-29T22:56:09.153190+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
