@@ -1,5 +1,112 @@
 [
   {
+    "id": "842cacd4b577e559f3c1",
+    "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+    "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "originalTitle": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+    "originalSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "translatedTitle": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+    "translatedSummary": "The top stories and transfer rumours from Thursday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+    "date": "2026-12-30T23:20:00+00:00",
+    "firstSeen": "2026-12-30T23:33:12.839148+00:00",
+    "lastSeen": "2026-12-30T23:33:12.839152+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Arsenal"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "f9215b3e492777a625de",
+    "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+    "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "originalTitle": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+    "originalSummary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "translatedTitle": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+    "translatedSummary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-30T19:11:08+00:00",
+    "firstSeen": "2026-12-30T23:33:08.473607+00:00",
+    "lastSeen": "2026-12-30T23:33:08.473610+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 65,
+    "relevance": 65,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Referência a negociações",
+      "Interesse de clube",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Liverpool",
+      "Manchester United",
+      "Nottingham Forest",
+      "Bayern Munich",
+      "Bayern",
+      "Borussia Dortmund",
+      "Dortmund"
+    ],
+    "regions": [
+      "Inglaterra",
+      "Alemanha"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "2fa4c3e8d7693840b603",
     "title": "Cardiff's Moylan living the dream amid transfer talk",
     "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
@@ -12,7 +119,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30T11:15:08+00:00",
     "firstSeen": "2026-12-30T18:00:23.151716+00:00",
-    "lastSeen": "2026-12-30T18:00:23.151721+00:00",
+    "lastSeen": "2026-12-30T23:33:13.940754+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -200,7 +307,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2026-12-30T18:00:27.256940+00:00",
+    "lastSeen": "2026-12-30T23:33:13.940831+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -244,7 +351,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T06:53:11+00:00",
     "firstSeen": "2026-12-29T09:59:25.993215+00:00",
-    "lastSeen": "2026-12-30T18:00:27.257020+00:00",
+    "lastSeen": "2026-12-30T23:33:13.940882+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2660,7 +2767,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-30T18:00:27.258072+00:00",
+    "lastSeen": "2026-12-30T23:33:13.941532+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
