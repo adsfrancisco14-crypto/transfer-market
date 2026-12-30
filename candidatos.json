@@ -1,5 +1,54 @@
 [
   {
+    "id": "d457afdcbebdcbb4e8d2",
+    "title": "Papers: Everton and Man Utd keen on Stones",
+    "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "originalTitle": "Papers: Everton and Man Utd keen on Stones",
+    "originalSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "translatedTitle": "Papers: Everton and Man Utd keen on Stones",
+    "translatedSummary": "The top stories and transfer rumours from Wednesday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+    "date": "2026-12-29T23:39:00+00:00",
+    "firstSeen": "2026-12-30T03:10:35.302524+00:00",
+    "lastSeen": "2026-12-30T03:10:35.302532+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Everton"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "1b38e64545d2d07d8f19",
     "title": "Man Utd latest: Juventus defender on January transfer shortlist",
     "summary": "",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2026-12-29T22:56:09.152341+00:00",
+    "lastSeen": "2026-12-30T03:10:36.117735+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -105,7 +154,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T06:53:11+00:00",
     "firstSeen": "2026-12-29T09:59:25.993215+00:00",
-    "lastSeen": "2026-12-29T22:56:09.152424+00:00",
+    "lastSeen": "2026-12-30T03:10:36.117821+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2521,7 +2570,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-29T22:56:09.153190+00:00",
+    "lastSeen": "2026-12-30T03:10:36.118786+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
