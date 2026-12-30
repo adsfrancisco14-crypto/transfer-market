@@ -1,5 +1,51 @@
 [
   {
+    "id": "2fa4c3e8d7693840b603",
+    "title": "Cardiff's Moylan living the dream amid transfer talk",
+    "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+    "originalTitle": "Cardiff's Moylan living the dream amid transfer talk",
+    "originalSummary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+    "translatedTitle": "Cardiff's Moylan living the dream amid transfer talk",
+    "translatedSummary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-30T11:15:08+00:00",
+    "firstSeen": "2026-12-30T18:00:23.151716+00:00",
+    "lastSeen": "2026-12-30T18:00:23.151721+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 35,
+    "relevance": 35,
+    "classificationReasons": [
+      "Sinal de transferência no título"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "23abdf95313106416f9a",
     "title": "Rangers set to offer Raskin new deal - Gossip",
     "summary": "Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
@@ -12,7 +58,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-30T09:43:08+00:00",
     "firstSeen": "2026-12-30T10:37:55.925189+00:00",
-    "lastSeen": "2026-12-30T10:37:55.925192+00:00",
+    "lastSeen": "2026-12-30T18:00:27.258123+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -154,7 +200,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2026-12-30T10:37:57.902346+00:00",
+    "lastSeen": "2026-12-30T18:00:27.256940+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -198,7 +244,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T06:53:11+00:00",
     "firstSeen": "2026-12-29T09:59:25.993215+00:00",
-    "lastSeen": "2026-12-30T10:37:57.902463+00:00",
+    "lastSeen": "2026-12-30T18:00:27.257020+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2614,7 +2660,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-30T10:37:57.903568+00:00",
+    "lastSeen": "2026-12-30T18:00:27.258072+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
