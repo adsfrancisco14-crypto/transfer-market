@@ -1,5 +1,101 @@
 [
   {
+    "id": "381644c4819dbadb654c",
+    "title": "Everton to open talks with Espanyol striker Fernandez",
+    "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+    "originalTitle": "Everton to open talks with Espanyol striker Fernandez",
+    "originalSummary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+    "translatedTitle": "Everton to open talks with Espanyol striker Fernandez",
+    "translatedSummary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31T20:03:49+00:00",
+    "firstSeen": "2027-01-01T00:25:39.023396+00:00",
+    "lastSeen": "2027-01-01T00:25:39.023399+00:00",
+    "status": "Negociações",
+    "suggestedStatus": "Negociações",
+    "phase": "Negociações",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 55,
+    "relevance": 55,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Referência a negociações",
+      "Dois ou mais clubes identificados"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Everton",
+      "Espanyol"
+    ],
+    "regions": [
+      "Inglaterra",
+      "Espanha"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "d1a5167d4d5913d6037b",
+    "title": "The men's footballers who could be on the move in January",
+    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "originalTitle": "The men's footballers who could be on the move in January",
+    "originalSummary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "translatedTitle": "The men's footballers who could be on the move in January",
+    "translatedSummary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31T19:07:30+00:00",
+    "firstSeen": "2027-01-01T00:25:37.745947+00:00",
+    "lastSeen": "2027-01-01T00:25:37.745951+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 20,
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [],
+    "league": "Por identificar",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "842cacd4b577e559f3c1",
     "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
     "summary": "The top stories and transfer rumours from Thursday's newspapers...",
@@ -307,7 +403,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2026-12-31T19:02:03.736588+00:00",
+    "lastSeen": "2027-01-01T00:25:41.873146+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -2767,7 +2863,7 @@
     "engineVersion": "7.3",
     "sourceCount": 1,
     "firstSeen": "2026-11-07T09:35:40+00:00",
-    "lastSeen": "2026-12-31T19:02:03.737438+00:00",
+    "lastSeen": "2027-01-01T00:25:41.873983+00:00",
     "verification": "Aguarda verificação editorial.",
     "classification": "Notícia de transferências",
     "transferRelevance": 20,
