@@ -1,5 +1,100 @@
 [
   {
+    "id": "daddde5858ca3d95dc89",
+    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "originalTitle": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "originalSummary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "translatedTitle": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "translatedSummary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01T15:44:39+00:00",
+    "firstSeen": "2027-01-01T15:56:24.896493+00:00",
+    "lastSeen": "2027-01-01T15:56:24.896496+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 40,
+    "relevance": 40,
+    "classificationReasons": [
+      "Sinal de transferência no título",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "Manchester United"
+    ],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
+    "id": "b668cc0ba7bf76c605fe",
+    "title": "All done deals from January 2027",
+    "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "originalTitle": "All done deals from January 2027",
+    "originalSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "translatedTitle": "All done deals from January 2027",
+    "translatedSummary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "source": "BBC Sport",
+    "domain": "www.bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01T11:35:03+00:00",
+    "firstSeen": "2027-01-01T15:56:28.666394+00:00",
+    "lastSeen": "2027-01-01T15:56:28.666396+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 20,
+    "relevance": 20,
+    "classificationReasons": [
+      "Sinal de transferência no resumo"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [],
+    "regions": [
+      "Inglaterra"
+    ],
+    "league": "Inglaterra",
+    "sourceLinks": [
+      {
+        "source": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "381644c4819dbadb654c",
     "title": "Everton to open talks with Espanyol striker Fernandez",
     "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
@@ -12,7 +107,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-31T20:03:49+00:00",
     "firstSeen": "2027-01-01T00:25:39.023396+00:00",
-    "lastSeen": "2027-01-01T07:24:00.603189+00:00",
+    "lastSeen": "2027-01-01T15:56:29.922121+00:00",
     "status": "Negociações",
     "suggestedStatus": "Negociações",
     "phase": "Negociações",
@@ -64,7 +159,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-31T19:07:30+00:00",
     "firstSeen": "2027-01-01T00:25:37.745947+00:00",
-    "lastSeen": "2027-01-01T07:24:00.603110+00:00",
+    "lastSeen": "2027-01-01T15:56:29.922067+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -403,7 +498,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-29T08:21:46+00:00",
     "firstSeen": "2026-12-29T09:59:25.298085+00:00",
-    "lastSeen": "2027-01-01T07:24:00.603245+00:00",
+    "lastSeen": "2027-01-01T15:56:29.922155+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
