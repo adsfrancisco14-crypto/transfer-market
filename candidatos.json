@@ -1,5 +1,54 @@
 [
   {
+    "id": "73db7728a2b8f67521d2",
+    "title": "Papers: Man Utd open talks for defender amid PSG interest",
+    "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "originalTitle": "Papers: Man Utd open talks for defender amid PSG interest",
+    "originalSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "translatedTitle": "Papers: Man Utd open talks for defender amid PSG interest",
+    "translatedSummary": "The top stories and transfer rumours from Saturday's newspapers...",
+    "source": "Sky Sports",
+    "domain": "www.skysports.com",
+    "url": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+    "date": "2027-01-01T22:15:00+00:00",
+    "firstSeen": "2027-01-02T02:19:36.448324+00:00",
+    "lastSeen": "2027-01-02T02:19:36.448327+00:00",
+    "status": "Rumor",
+    "suggestedStatus": "Rumor",
+    "phase": "Rumor",
+    "editorStatus": "Por verificar",
+    "verification": "Por verificar",
+    "verificationStatus": "Por verificar",
+    "transferRelevance": 25,
+    "relevance": 25,
+    "classificationReasons": [
+      "Sinal de transferência no resumo",
+      "Clube identificado"
+    ],
+    "player": "",
+    "detectedPlayers": [],
+    "currentClub": "",
+    "destination": "",
+    "detectedClubs": [
+      "PSG"
+    ],
+    "regions": [
+      "França"
+    ],
+    "league": "França",
+    "sourceLinks": [
+      {
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk"
+      }
+    ],
+    "sourceCount": 1,
+    "translationStatus": "failed",
+    "translationVersion": "",
+    "displayLanguage": "original",
+    "engineVersion": "7.3"
+  },
+  {
     "id": "daddde5858ca3d95dc89",
     "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
     "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
@@ -12,7 +61,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
     "date": "2027-01-01T15:44:39+00:00",
     "firstSeen": "2027-01-01T15:56:24.896493+00:00",
-    "lastSeen": "2027-01-01T21:54:49.324106+00:00",
+    "lastSeen": "2027-01-02T02:19:37.265627+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -61,7 +110,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
     "date": "2027-01-01T11:35:03+00:00",
     "firstSeen": "2027-01-01T15:56:28.666394+00:00",
-    "lastSeen": "2027-01-01T21:54:49.324378+00:00",
+    "lastSeen": "2027-01-02T02:19:37.265796+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
@@ -107,7 +156,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-31T20:03:49+00:00",
     "firstSeen": "2027-01-01T00:25:39.023396+00:00",
-    "lastSeen": "2027-01-01T21:54:49.324267+00:00",
+    "lastSeen": "2027-01-02T02:19:37.265759+00:00",
     "status": "Negociações",
     "suggestedStatus": "Negociações",
     "phase": "Negociações",
@@ -159,7 +208,7 @@
     "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-31T19:07:30+00:00",
     "firstSeen": "2027-01-01T00:25:37.745947+00:00",
-    "lastSeen": "2027-01-01T21:54:49.324204+00:00",
+    "lastSeen": "2027-01-02T02:19:37.265711+00:00",
     "status": "Rumor",
     "suggestedStatus": "Rumor",
     "phase": "Rumor",
